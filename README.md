@@ -1,16 +1,16 @@
-## Hi there 👋
+# Enzo Phung
 
-<!--
-**Rong-Rong11/Rong-Rong11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en L3 informatique à CY Cergy Paris Université. Je recherche un stage en analyse de données ou en data science du **26 avril au 17 juin 2027**.
 
-Here are some ideas to get you started:
+## Ce que je pratique
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Analyse et visualisation** · Python, pandas, NumPy, Matplotlib et Seaborn. En TD, j'ai utilisé pandas pour explorer un jeu de données de 6 234 titres et suivre l'évolution des catégories.
+- **Bases de données** · SQL et PostgreSQL. Requêtes avec jointures et agrégations pour suivre les séances et les performances d'une salle de sport connectée.
+
+## Projets
+
+- **Salle de sport connectée** · J'ai développé le serveur TCP en Python et écrit 10 requêtes PostgreSQL pour exploiter les résultats des séances.
+- **[Plein Malin](https://github.com/Rong-Rong11/Plein_Malin)** · En binôme, j'ai développé un comparateur de prix des carburants. Les tendances mensuelles reposent sur une archive XML couvrant 14 420 stations en 2025.
+- **[Music Library Manager](https://github.com/FatmaZahraBaarir/music-library-manager)** · J'ai développé le CLI Python pour les métadonnées MP3 et FLAC et implémenté l'import et l'export de playlists XSPF.
+
+[LinkedIn](https://www.linkedin.com/in/enzo-phung-data/)
